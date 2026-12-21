@@ -4,3 +4,8 @@ PRACTICE :Python Variables Program
 IDE used :VS Code
 STATUS:Completed
 
+Day2-21 December 2026
+TOPIC COMPLETED :Type casting and Comments
+PRACTICE :Python Type casting programs
+IDE used :Vs code
+STATUS :COMPLETED
