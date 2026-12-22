@@ -9,3 +9,9 @@ TOPIC COMPLETED :Type casting and Comments
 PRACTICE :Python Type casting programs
 IDE used :Vs code
 STATUS :COMPLETED
+
+Day3-22 December 2026
+TOPIC COMPLETED :Input and Output Functions
+PRACTICE :Python input and output example programs
+IDE used :Vs code
+STATUS:Completed
