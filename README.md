@@ -15,3 +15,9 @@ TOPIC COMPLETED :Input and Output Functions
 PRACTICE :Python input and output example programs
 IDE used :Vs code
 STATUS:Completed
+
+Day4-23 December 2026
+TOPIC COMPLETED :Operators
+PRACTICE :Operators example programs
+IDE used:Vs code
+STATUS :Completed
