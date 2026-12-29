@@ -21,3 +21,11 @@ TOPIC COMPLETED :Operators
 PRACTICE :Operators example programs
 IDE used:Vs code
 STATUS :Completed
+
+Day-5 29 December 2026
+TOPIC COMPLETED :Conditionals
+PRACTICE :Conditionals example programs
+IDE used:Vs code
+STATUS :Completed
+
+
